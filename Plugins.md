@@ -44,6 +44,9 @@ Plugin I made to create, store, edit, and track a player's quest.
   6. `saveData`
   7. `loadData`
   8. `rawQuestList`
-# TitanLib
+# [TitanLib](https://github.com/titanborn-admin/TitanLib)
+
+Common library for all Titanborn plugins
+
 ## Commands
 1. `tooltip` | root command for tooltips
