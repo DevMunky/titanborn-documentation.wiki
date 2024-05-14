@@ -1,4 +1,7 @@
-# TitanQuests
+# [TitanQuests](https://github.com/titanborn-admin/TitanQuests)
+
+Plugin I made to create, store, edit, and track a player's quest.
+
 ## Commands
 
 * `tbquests` | root command 
