@@ -41,3 +41,6 @@
   6. `saveData`
   7. `loadData`
   8. `rawQuestList`
+# TitanLib
+## Commands
+1. `tooltip` | root command for tooltips
